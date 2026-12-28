@@ -1,1 +1,1 @@
-# Test-Automation-Assignments
+# Test-Automation - JavaScript Assignments
